@@ -1,0 +1,137 @@
+/* Global Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f6fa;
+    margin: 0;
+    padding: 0;
+    color: #333;
+  }
+  
+  .container {
+    max-width: 700px;
+    margin: 50px auto;
+    background-color: #ffffff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Headings */
+  h1 {
+    text-align: center;
+    color: #2f3640;
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+  
+  h2 {
+    color: #2f3640;
+    margin-top: 30px;
+    font-size: 1.2rem;
+    border-bottom: 2px solid #dcdde1;
+    padding-bottom: 5px;
+  }
+  
+  /* Meal Form */
+  .meal-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 25px;
+  }
+  
+  .meal-form label {
+    font-weight: 600;
+  }
+  
+  .meal-form input,
+  .meal-form select {
+    padding: 10px 12px;
+    border: 1px solid #dcdde1;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border 0.3s;
+  }
+  
+  .meal-form input:focus,
+  .meal-form select:focus {
+    outline: none;
+    border-color: #1e90ff;
+  }
+  
+  /* Buttons */
+  .meal-form button {
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    background-color: #ff7200;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+  }
+  
+  .meal-form button:hover {
+    background-color: grey;
+    transform: translateY(-2px);
+  }
+  
+  /* Meal List */
+  ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  ul li {
+    background-color: #f1f2f6;
+    margin: 8px 0;
+    padding: 12px 15px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1rem;
+  }
+  
+  ul li button {
+    padding: 5px 10px;
+    font-size: 0.9rem;
+    border: none;
+    border-radius: 6px;
+    background-color: #ff6b6b;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  ul li button:hover {
+    background-color: #e84118;
+  }
+  
+  /* Quick Meal Suggestions */
+  #mealSuggestions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  
+  #mealSuggestions li {
+    background-color: #dcdde1;
+    font-size: 0.95rem;
+    padding: 10px;
+    border-radius: 6px;
+  }
+  
+  /* Responsive */
+  @media (max-width: 600px) {
+    .container {
+      margin: 20px;
+      padding: 20px;
+    }
+  
+    #mealSuggestions {
+      grid-template-columns: 1fr;
+    }
+  }
+  

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Developer Nutrition Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Developer Nutrition Assistant</h1>
+    <audio id="mealSound" src="Alarm clock is broken.mp3" preload="auto"></audio>
+    <div class="meal-form">
+      <h2>Add Eating Window</h2>
+
+      <div>
+      <label for="mealTime">Time:</label>
+      <input type="time" id="mealTime" style="width: 150px; height: 40px;">
+
+      <label for="mealType" style="margin-left: 100px;">Type:</label>
+      <select id="mealType">
+        <option>Breakfast/Fuel</option>
+        <option>Snack</option>
+        <option>Lunch</option>
+        <option>Dinner</option>
+      </select>
+    </div>
+      <button id="addMealBtn">Add Meal</button>
+    </div>
+
+    <h2>Suggested places to order Food</h2>
+
+    <div class="foodPLaces">
+
+    
+<span><b> Inwang Food</b></span> <a href="https://www.inwangfoods.ng/">Order Now</a>
+
+</div>
+
+<style>
+    .foodPLaces {
+        background-color: #f1f2f6;
+    margin: 8px 0;
+    padding: 12px 15px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1rem;
+    }
+a  {
+float: right; 
+text-decoration: none; 
+padding: 5px 10px;
+    font-size: 0.9rem;
+    border: none;
+    border-radius: 6px;
+    background-color:green;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+a:hover {
+    background-color: grey;
+}
+</style>
+
+
+
+
+    <h2>Scheduled Meals</h2>
+    <ul id="mealList"></ul>
+
+    <h2>Quick Meal Suggestions</h2>
+    <ul id="mealSuggestions">
+      <li>Greek yogurt + oats + berries</li>
+      <li>Eggs + avocado toast</li>
+      <li>Chicken + quinoa + broccoli</li>
+      <li>Tofu stir-fry + rice</li>
+      <li>Nuts + dried fruit</li>
+      <li>Hummus + veggie sticks</li>
+      <li>Salmon + sweet potato + spinach</li>
+      <li>Lentil curry + rice</li>
+    </ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
